@@ -1,0 +1,37 @@
+[
+    {
+        "first_name": "Carol",
+        "last_name": "Williams",
+        "email": "carol.williams@mail.kz"
+    },
+    {
+        "first_name": "Alice",
+        "last_name": "Smith",
+        "email": "alice.smith@mail.kz"
+    },
+    {
+        "first_name": "David",
+        "last_name": "Brown",
+        "email": "david.brown@mail.kz"
+    },
+    {
+        "first_name": "Amina",
+        "last_name": "Sovetbek",
+        "email": "amina.sovetbek@mail.kz"
+    },
+    {
+        "first_name": "Sanzhar",
+        "last_name": "Aibarov",
+        "email": "sanzhar.aibarov@mail.kz"
+    },
+    {
+        "first_name": "Eva",
+        "last_name": "Davis",
+        "email": "eva.davis@mail.kz"
+    },
+    {
+        "first_name": "Asiya",
+        "last_name": "Almasovna",
+        "email": "asiya.almasovna@mail.kz"
+    }
+]
